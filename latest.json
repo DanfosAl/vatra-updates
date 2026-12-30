@@ -1,0 +1,12 @@
+{
+  "code": 20,
+  "name": "3.0",
+  "file": "Vatra-3.0.apk",
+  "size": 12498722,
+  "sha256": "0adbd61a6a3b0bef06fd5f654992d3cb8c77fb6170cbd4a3bb9bc1d4be92ee70",
+  "least": 26,
+  "news": [
+    "Vatra finds its own updates, tells you, and installs them with one tap.",
+    "Pairing a Dreame robot with its base is more patient, tries three ways, and keeps a log you can share."
+  ]
+}
