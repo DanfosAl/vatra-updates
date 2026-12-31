@@ -1,11 +1,13 @@
 {
-  "code": 21,
-  "name": "3.0.1",
-  "file": "Vatra-3.0.1.apk",
-  "size": 12498714,
-  "sha256": "83d6e9736a566269dcadcffdfa1abad1aa7bc51febca8af6e00092f003aad388",
+  "code": 22,
+  "name": "3.1",
+  "file": "Vatra-3.1.apk",
+  "size": 12580638,
+  "sha256": "43a0c3d774f9bd67a83c52c23a23467fffeaab5bd2ea7be7db159a2673785954",
   "least": 26,
   "news": [
-    "Vatra waits for a phone that needs longer to install an update, and opens no second window."
+    "Your own order: hold a card on the home screen and pull it up or down. The TV or the robot can be on top too.",
+    "Hide a card you don't need now, like the heater in summer. It stays connected, and you can bring it back any time.",
+    "Delete scenes you don't use, also Movie, Sleep and Leaving, and choose which one comes first."
   ]
 }
