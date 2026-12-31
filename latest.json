@@ -1,13 +1,14 @@
 {
-  "code": 22,
-  "name": "3.1",
-  "file": "Vatra-3.1.apk",
-  "size": 12580638,
-  "sha256": "43a0c3d774f9bd67a83c52c23a23467fffeaab5bd2ea7be7db159a2673785954",
+  "code": 23,
+  "name": "3.2",
+  "file": "Vatra-3.2.apk",
+  "size": 12678946,
+  "sha256": "61157d17b99a7e699a992330334256ea8d2cd6e037eb65fc840b914dade00fd5",
   "least": 26,
   "news": [
-    "Your own order: hold a card on the home screen and pull it up or down. The TV or the robot can be on top too.",
-    "Hide a card you don't need now, like the heater in summer. It stays connected, and you can bring it back any time.",
-    "Delete scenes you don't use, also Movie, Sleep and Leaving, and choose which one comes first."
+    "The Dreame robot's floor plan, live: see where it is and where it has cleaned.",
+    "Tap the rooms it should clean, or draw a box around one spot. It vacuums, mops, does both at once, or vacuums first and mops after.",
+    "Timers and scenes can send it out as well, for example every evening after closing.",
+    "Messages when it's done, stuck or needs water. You switch them on under Settings > Extras."
   ]
 }
