@@ -1,15 +1,12 @@
 {
-  "code": 24,
-  "name": "3.3",
-  "file": "Vatra-3.3.apk",
-  "size": 12832757,
-  "sha256": "d68c6e3a1417e106e07d71509ba6985865183a119aab7fdde644f4b158a3e298",
+  "code": 25,
+  "name": "3.3.1",
+  "file": "Vatra-3.3.1.apk",
+  "size": 12832753,
+  "sha256": "eaf5d7895ceed2ca6c62fe818773fa8727537c1cb30250da9e24b967a6d165fc",
   "least": 26,
   "news": [
-    "In the glass look, home fills the whole screen, and the temperature is as big as it gets.",
-    "Ambient light: your devices light up the room behind the glass, and its daylight follows the real sunrise and sunset.",
-    "The real weather is on the glass: rain, snow, frost, and fog you can draw in.",
-    "How warm it is outside, and a tip when opening a window would do.",
-    "Each one has its own switch in Settings. You can change the town there too."
+    "Holding a finger on the home screen no longer opens anything. Cards and scenes, and the choice of your TV apps, are in Settings.",
+    "Since 3.3: home fills the whole screen in the glass look, with ambient light and the real weather on the glass."
   ]
 }
