@@ -1,14 +1,15 @@
 {
-  "code": 23,
-  "name": "3.2",
-  "file": "Vatra-3.2.apk",
-  "size": 12678946,
-  "sha256": "61157d17b99a7e699a992330334256ea8d2cd6e037eb65fc840b914dade00fd5",
+  "code": 24,
+  "name": "3.3",
+  "file": "Vatra-3.3.apk",
+  "size": 12832757,
+  "sha256": "d68c6e3a1417e106e07d71509ba6985865183a119aab7fdde644f4b158a3e298",
   "least": 26,
   "news": [
-    "The Dreame robot's floor plan, live: see where it is and where it has cleaned.",
-    "Tap the rooms it should clean, or draw a box around one spot. It vacuums, mops, does both at once, or vacuums first and mops after.",
-    "Timers and scenes can send it out as well, for example every evening after closing.",
-    "Messages when it's done, stuck or needs water. You switch them on under Settings > Extras."
+    "In the glass look, home fills the whole screen, and the temperature is as big as it gets.",
+    "Ambient light: your devices light up the room behind the glass, and its daylight follows the real sunrise and sunset.",
+    "The real weather is on the glass: rain, snow, frost, and fog you can draw in.",
+    "How warm it is outside, and a tip when opening a window would do.",
+    "Each one has its own switch in Settings. You can change the town there too."
   ]
 }
