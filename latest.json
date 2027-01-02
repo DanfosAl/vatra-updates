@@ -1,12 +1,13 @@
 {
-  "code": 25,
-  "name": "3.3.1",
-  "file": "Vatra-3.3.1.apk",
-  "size": 12832753,
-  "sha256": "eaf5d7895ceed2ca6c62fe818773fa8727537c1cb30250da9e24b967a6d165fc",
+  "code": 26,
+  "name": "3.4",
+  "file": "Vatra-3.4.apk",
+  "size": 12881937,
+  "sha256": "0889d9264c46d7e0f4d7a895ddf250d18223f94358562b4812e2a81591978592",
   "least": 26,
   "news": [
-    "Holding a finger on the home screen no longer opens anything. Cards and scenes, and the choice of your TV apps, are in Settings.",
-    "Since 3.3: home fills the whole screen in the glass look, with ambient light and the real weather on the glass."
+    "Ready on time: say when a room should be warm or cool, and Vatra works out when to start the AC. Choose it in a timer, or for your alarm.",
+    "Clean air: tells you when the air outside is bad, and then doesn't offer to open a window.",
+    "Muddy paws: when you come back from a walk and it's wet outside, Vatra asks if the robot should clean the hall. Switch it on in Extras."
   ]
 }
